@@ -1,0 +1,120 @@
+{
+  "projectType": "saas",
+  "projectName": "Kloni",
+  "projectDescription": "E-commerce inventory management system for synchronizing Mercado Libre product listings across multiple accounts",
+  "theme": "aspen",
+  "primaryColor": "#0EA5E9",
+  "lightColor": "#38BDF8",
+  "darkColor": "#0284C7",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/product-cloning",
+              "features/order-processing",
+              "features/multi-account-management",
+              "features/inventory-sync"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "architecture/overview",
+              "architecture/clean-architecture",
+              "architecture/tech-stack"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/authentication",
+              "guides/mercado-libre-integration",
+              "guides/webhooks",
+              "guides/environment-variables"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/stores",
+              "api/announcements",
+              "api/orders"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Deployment",
+        "groups": [
+          {
+            "group": "Setup",
+            "pages": [
+              "deployment/docker",
+              "deployment/terraform",
+              "deployment/aws-infrastructure"
+            ]
+          },
+          {
+            "group": "Operations",
+            "pages": [
+              "deployment/monitoring",
+              "deployment/troubleshooting"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Contributing",
+            "pages": [
+              "development/getting-started",
+              "development/testing",
+              "development/project-structure"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Product cloning across multiple Mercado Libre accounts",
+    "Real-time order processing via webhooks and AWS SQS",
+    "Multi-account OAuth integration",
+    "Automated inventory synchronization",
+    "Next.js dashboard with Auth0 authentication"
+  ],
+  "publicApiSurface": [
+    "POST /store - Register a new store",
+    "POST /store/meli-credentials - Register Mercado Libre credentials",
+    "POST /announcement - Clone product announcement",
+    "POST /announcement/import - Import existing announcement",
+    "GET /announcement/{sku} - Get announcements by SKU",
+    "POST /order/meli-notification - Receive Mercado Libre order webhook"
+  ]
+}
